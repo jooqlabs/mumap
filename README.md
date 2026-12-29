@@ -13,7 +13,7 @@
 ---
 
 ### 🌐 Live Platform Access
-*   **GitHub Repository:** [github.com/jabirlab/mumap](https://github.com/jooqlabs/mumap)
+*   **GitHub Repository:** [github.com/jooqlabs/mumap](https://github.com/jooqlabs/mumap)
 *   **Interactive Streamlit Portal:** [mumap.onrender.com](https://mumap.onrender.com)
 
 ---
