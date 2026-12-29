@@ -13,9 +13,8 @@
 ---
 
 ### 🌐 Live Platform Access
-*   **GitHub Repository:** [github.com/jabirlab/mumap](https://github.com/jabirlab/mumap)
-*   **Live Interactive Web Atlas:** [jabirlab.github.io/mumap](https://jabirlab.github.io/mumap)
-*   **Interactive Streamlit Portal:** [mymumap.streamlit.app](https://mymumap.streamlit.app)
+*   **GitHub Repository:** [github.com/jabirlab/mumap](https://github.com/jooqlabs/mumap)
+*   **Interactive Streamlit Portal:** [mumap.onrender.com](https://mumap.onrender.com)
 
 ---
 
